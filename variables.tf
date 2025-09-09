@@ -1,0 +1,11 @@
+variable "ami" {}
+variable "instance_type" {}
+variable "cidr_block" {}
+variable "subnet_cidr_pub_1" {}
+variable "subnet_cidr_pub_2" {}
+variable "subnet_cidr_pvt_1" {}
+variable "subnet_cidr_pvt_2" {}
+variable "availability_zone_Pub-1" {}
+variable "availability_zone_Pub-2" {}
+variable "availability_zone_Pvt-1" {}
+variable "availability_zone_Pvt-2" {}
